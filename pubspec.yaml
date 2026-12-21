@@ -1,0 +1,6 @@
+name: muhamad_karaba_lab
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
